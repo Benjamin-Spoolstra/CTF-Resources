@@ -25,13 +25,13 @@ A running list of tools I'm familiar with and have used across various CTF (Capt
 
 ## Binary Exploitation
 
-*No tools listed yet.*
+*Coming soon*
 
 ---
 
 ## Reverse Engineering
 
-*No tools listed yet.*
+*Coming Soon*
 
 ---
 
@@ -54,7 +54,7 @@ A running list of tools I'm familiar with and have used across various CTF (Capt
 
 ## Steganography
 
-*No tools listed yet.*
+*Coming soon*
 
 ---
 
@@ -76,4 +76,4 @@ A running list of tools I'm familiar with and have used across various CTF (Capt
 
 ## Wireless
 
-*No tools listed yet.*
+*Coming soon*
