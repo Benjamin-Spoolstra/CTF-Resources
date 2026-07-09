@@ -4,7 +4,17 @@ A running list of tools I'm familiar with and have used across various CTF (Capt
 
 ---
 
-## General Purpose
+## CTF Strategies
+| Tool | Description |
+|------|-------------|
+| [CTF Handbook](https://ctf101.org/) | Crash course on common CTF categories |
+| [CTF Primer](https://primer.cylabacademy.org/) | Detailed CTF starter guide for beginners |
+| [CTF Cheatsheet](https://uppusaikiran.github.io/hacking/Capture-the-Flag-CheatSheet/) | Useful collection of CTF tips |
+| [CTFs](https://www.geeksforgeeks.org/ethical-hacking/what-is-ctfs-capture-the-flag/) | General explaination of what CTFs are |
+
+---
+
+## General Category
 
 | Tool | Description |
 |------|-------------|
