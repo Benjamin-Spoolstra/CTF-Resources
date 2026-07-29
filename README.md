@@ -27,6 +27,7 @@ A running list of tools I'm familiar with and have used across various CTF (Capt
 
 | Tool | Description |
 |------|-------------|
+| [Darkmoon](https://github.com/ASCIT31/Dark-Moon) | Open source (GPL-3.0) autonomous AI penetration testing platform for web, API, Active Directory and Kubernetes |
 | [SQLMap](https://sqlmap.org/) | Automated SQL injection detection and exploitation tool |
 | [Burp Suite](https://portswigger.net/burp) | Web application security testing platform for intercepting and manipulating HTTP traffic |
 | [Web Inspector](https://webkit.org/web-inspector/) | Browser-based developer tools for inspecting and debugging web pages |
