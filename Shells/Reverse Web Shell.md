@@ -93,4 +93,10 @@ If you want to upgrade to a full bash shell and the system has python installed 
 python3 -c 'import pty; pty.spawn("/bin/bash")'
 ```
 
+Add an `XTERM` entry if you like being able to clear your session of garbage.
+
+```bash
+export TERM=xterm 
+```
+
 You should now have a full reverse shell established. 
