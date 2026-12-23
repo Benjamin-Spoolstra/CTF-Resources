@@ -1,4 +1,4 @@
-# Bash Reverse Web Shell
+# Bash Reverse Shell
 
 Use this bash reverse shell in CTFs or authorized ethical hacking engagements only.
 
