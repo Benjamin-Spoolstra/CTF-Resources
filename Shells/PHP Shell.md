@@ -1,4 +1,4 @@
-# PHP Reverse Web Shell
+# PHP Reverse Shell
 
 Use this reverse shell in CTFs or authorized ethical hacking engagements only.
 
